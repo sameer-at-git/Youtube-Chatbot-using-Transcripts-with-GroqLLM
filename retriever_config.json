@@ -1,0 +1,10 @@
+{
+    "vectorstore_path": "faiss_index",
+    "search_kwargs": {
+        "k": 4
+    },
+    "tags": [
+        "FAISS",
+        "HuggingFaceEmbeddings"
+    ]
+}

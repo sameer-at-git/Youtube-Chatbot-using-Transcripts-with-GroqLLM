@@ -1,0 +1,12 @@
+youtube-transcript-api
+langchain-community
+langchain-openai
+faiss-cpu
+tiktoken
+ipykernel
+langchain
+sentence-transformers
+transformers
+langchain-groq
+
+
