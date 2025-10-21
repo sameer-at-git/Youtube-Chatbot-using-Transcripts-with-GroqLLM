@@ -4,6 +4,25 @@
 
 ---
 
+## Example: Asking a Question from YouTube Transcript
+
+```python
+from chat import ask_question
+from vector import create_faiss_index
+
+# Load FAISS index
+faiss_index = create_faiss_index("index/faiss_index.json")
+
+# Ask a question about the video content
+answer = ask_question(faiss_index, "What is the main topic discussed?")
+print(answer)
+```
+
+```
+text
+Answer: The video discusses the advancements in nuclear fusion technology and its potential impact on future energy systems.
+```
+
 ## Project Description
 
 This project allows you to:
@@ -118,7 +137,3 @@ print(response)
 ## License
 
 MIT License
-
-```
-
-```
